@@ -36,7 +36,8 @@ RESET (`KEY0`) returns the system to IDLE from any state.
 | Component | Function |
 |---|---|
 | `KEY0` | RESET (active low) |
-| `KEY1` | START / PAUSE |
+| `SW8` | START EXECUTION |
+| `SW9` | PAUSE DURING EXECUTION |
 | `SW[2:0]` | Attempt limit selection |
 | `LEDR[0]` | Turns ON when the secret combination is found |
 | `LEDR[9:7]` | FSM state in binary |
