@@ -1,0 +1,8 @@
+
+State Machine - |de10_top|top_level:U_CORE|FSM:U_FSM|estado
+Name estado.FINALIZADO estado.PAUSA estado.EXECUCAO estado.PREPARO estado.ESPERA 
+estado.ESPERA 0 0 0 0 0 
+estado.PREPARO 0 0 0 1 1 
+estado.EXECUCAO 0 0 1 0 1 
+estado.PAUSA 0 1 0 0 1 
+estado.FINALIZADO 1 0 0 0 1 
