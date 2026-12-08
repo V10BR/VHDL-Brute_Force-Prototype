@@ -93,21 +93,7 @@ RESET (`KEY0`) returns the system to IDLE from any state.
 
 The testbench instantiates `top_level` with reduced timing parameters (`CLK_FREQ => 1000` and `STEP_CYCLES => 100`) and checks the expected behavior using `assert` statements.
 
-Run the following commands in ModelSim or Questa:
 
-```bash
-vlib work
-
-vcom src/button_cond.vhd src/limit_decoder.vhd src/sequence_rom.vhd src/rng.vhd \
-     src/index_counter.vhd src/verifier.vhd src/step_timer.vhd src/fsm.vhd \
-     src/top_level.vhd tb/tb_fpga_brute_force.vhd
-
-vsim work.tb_fpga_brute_force
-
-add wave -radix unsigned /tb_fpga_brute_force/*
-
-run -all
-```
 
 If any message containing `FAILED` appears in the console, the corresponding test did not pass.
 
