@@ -101,3 +101,9 @@ If any message containing `FAILED` appears in the console, the corresponding tes
 ## Known Limitations
 
 - The LFSR is deterministic. Variation between runs depends
+  
+## Contributors
+
+- [Breno José Barbosa](https://github.com/brenouubarbosa)
+- [Pedro Henrique Oliveira Santos](https://github.com/pedrockh)
+- [Vinicius Barbosa da Costa](https://github.com/V10BR)
