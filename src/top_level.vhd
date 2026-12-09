@@ -46,7 +46,7 @@ begin
        generic map (CLK_FREQ => CLK_FREQ)
        port map (CLOCK, RESET_N, PAUSE_BTN, pause_p);
 
-   -U_SEL : entity work.limit_decoder
+   U_SEL : entity work.limit_decoder
         port map (LIMIT_SEL => SW, LIMIT_VALUE => limit_value);
 
     U_FSM : entity work.fsm
