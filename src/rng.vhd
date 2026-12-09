@@ -1,3 +1,11 @@
+-- Exemplo de sequência pseudoaleatória (LFSR de 7 bits):
+-- Reset:   lfsr = "0000001" (1)   | LOAD = '1' -> ref_reg = 0 (1 - 1)
+-- Clock 1: lfsr = "0000010" (2)   | LOAD = '1' -> ref_reg = 1 (2 - 1)
+-- Clock 2: lfsr = "0000100" (4)   | LOAD = '1' -> ref_reg = 3 (4 - 1)
+-- ... (os bits deslocam e o XOR realimenta a cada pulso de clock) ...
+-- Clock N: lfsr = "1101110" (110) | > 100 -> ref_reg mantém o último válido
+-- Clock N+1: lfsr = "1011101" (93)| <= 100 -> ref_reg = 92 (93 - 1)
+-- Usuário inicia busca (LOAD = '0'): ref_reg trava em 92 (índice da senha na ROM)
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
