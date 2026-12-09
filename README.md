@@ -1,4 +1,4 @@
-# Controlled Sequence Generator with Attempt Counter (FPGA / VHDL)
+# Controlled Sequence Generator with Attempt Counter (FPGA / VHDL) .
 
 An educational brute-force search simulator developed in VHDL for the **DE10-Lite (Intel MAX 10)** FPGA board.
 
